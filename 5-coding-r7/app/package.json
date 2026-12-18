@@ -21,7 +21,7 @@
     "validate": "npm run format:check && npm run lint && npm run typecheck && npm run build && npm run test && npm run check:openapi && npm run check:migrations && npm run check:docker"
   },
   "dependencies": {
-    "@azure/identity": "4.13.1",
+    "@azure/identity": "4.14.1",
     "@azure/service-bus": "7.9.5",
     "mssql": "12.7.0"
   },
